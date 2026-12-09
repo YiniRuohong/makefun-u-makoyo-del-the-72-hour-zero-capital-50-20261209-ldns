@@ -1,0 +1,19 @@
+{
+  "name": "72-hour-zero-capital-500-playbook",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A program that writes a 72-hour, $0-capital, $500 playbook for a solo developer using an AI coding assistant.",
+  "scripts": {
+    "start": "tsx main.ts",
+    "check": "tsc --noEmit --target ES2022 --module NodeNext --moduleResolution NodeNext --types node main.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
